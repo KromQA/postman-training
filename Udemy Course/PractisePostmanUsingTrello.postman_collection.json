@@ -1,0 +1,403 @@
+{
+	"info": {
+		"_postman_id": "b51bbd46-f010-484a-88af-7d6473c90ada",
+		"name": "Trello",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "13316318"
+	},
+	"item": [
+		{
+			"name": "Get all boards",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/members/karolkromski1/boards?Key={{TrelloKeyAPI}}&Token={{TrelloTokenAPI}}",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"members",
+						"karolkromski1",
+						"boards"
+					],
+					"query": [
+						{
+							"key": "Key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "Token",
+							"value": "{{TrelloTokenAPI}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get single board",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/boards/:id?key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"boards",
+						":id"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						}
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "678bf727a4c4cc03150fcad3"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create board",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/boards/?name=Learning Postman&key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"boards",
+						""
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Learning Postman"
+						},
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create TODO list",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/lists?name=To Do&key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}&idBoard=678bfdce8d095e95247fc130",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"lists"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "To Do"
+						},
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						},
+						{
+							"key": "idBoard",
+							"value": "678bfdce8d095e95247fc130"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create InProgress list",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/lists?name=In Progress&key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}&idBoard=678bfdce8d095e95247fc130",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"lists"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "In Progress"
+						},
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						},
+						{
+							"key": "idBoard",
+							"value": "678bfdce8d095e95247fc130"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Done list",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/lists?name=Done&key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}&idBoard=678bfdce8d095e95247fc130",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"lists"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Done"
+						},
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						},
+						{
+							"key": "idBoard",
+							"value": "678bfdce8d095e95247fc130"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Card in ToDo list",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/cards?name=Sign-up for Trello&idList=678bffc673ce7c0bfa999ee6&key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"cards"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Sign-up for Trello"
+						},
+						{
+							"key": "idList",
+							"value": "678bffc673ce7c0bfa999ee6"
+						},
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Move all Cards in List",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/lists/:id/moveAllCards?idBoard=678bfdce8d095e95247fc130&idList=678bff9e07d50688308e8f4d&key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"lists",
+						":id",
+						"moveAllCards"
+					],
+					"query": [
+						{
+							"key": "idBoard",
+							"value": "678bfdce8d095e95247fc130"
+						},
+						{
+							"key": "idList",
+							"value": "678bff9e07d50688308e8f4d"
+						},
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						}
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "678bffc673ce7c0bfa999ee6"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete board",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{BaseURL}}/boards/:id/?key={{TrelloKeyAPI}}&token={{TrelloTokenAPI}}",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"boards",
+						":id",
+						""
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "{{TrelloKeyAPI}}"
+						},
+						{
+							"key": "token",
+							"value": "{{TrelloTokenAPI}}"
+						}
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "678bfdd1d29ebf26fb9a88dd"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "BaseURL",
+			"value": "https://api.trello.com",
+			"type": "string"
+		},
+		{
+			"key": "TrelloKeyAPI",
+			"value": "6b62ecf6922aa856ffef3437e905ba39",
+			"type": "string"
+		},
+		{
+			"key": "TrelloTokenAPI",
+			"value": "ATTA532dfa9a7616c209980b0aa547d9652558bbd6530a54a5ee604309abac168b703A8533C7",
+			"type": "string"
+		},
+		{
+			"key": "BoardName",
+			"value": "Learning Postman",
+			"type": "default"
+		}
+	]
+}
